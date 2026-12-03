@@ -1,0 +1,207 @@
+/* GENERAL PAGE STYLING */
+
+/* Styling adapted from Demo 1. I used the demo as 
+a reference for the page layout, spacing, and 
+overall styling. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    color: #3d2630;
+    position: relative;
+}
+
+
+/* BACKGROUND IMAGE */
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("abstract-pink-background-with-wavy-shapes-suitable-website-flyers-posters_884160-1020.avif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+
+    opacity: 0.3;
+    z-index: -1;
+}
+
+
+/* HEADER */
+
+header {
+    max-width: 850px;
+    margin: 0 auto 20px auto;
+    padding: 35px;
+    text-align: center;
+}
+
+header img {
+    height: 100px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #f0c3d0;
+}
+
+h1 {
+    margin: 5px 0;
+    color: #350515;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+hr {
+    width: 80%;
+    border: none;
+    border-top: 2px solid #f0c3d0;
+    margin: 15px auto;
+}
+
+
+/* CONTACT LINKS */
+
+.contact {
+    margin-bottom: 0;
+}
+
+a {
+    color: #24020e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #6f2845;
+    text-decoration: underline;
+}
+
+
+/* SECTIONS */
+
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(252, 247, 250, 0.95);
+    border-radius: 16px;
+}
+
+h2 {
+    text-align: center;
+    color: #350515;
+}
+
+h3 {
+    color: #1c020d;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* SKILLS AND EXPERIENCE LAYOUT */
+
+.skills-experience {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.skills {
+    width: 250px;
+    margin: 20px 0;
+}
+
+.experience {
+    width: 600px;
+    margin: 20px 0;
+}
+
+
+/* SKILLS LISTS */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 7px 0;
+}
+
+li::marker {
+    color: #1e020e;
+}
+
+
+/* FOOTER */
+
+footer {
+    max-width: 850px;
+    margin: 25px auto 0 auto;
+    padding: 15px;
+    text-align: center;
+    color: #350515;
+}
+
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+    .skills-experience {
+        display: block;
+    }
+
+    .skills,
+    .experience {
+        width: 100%;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+.projects {
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.projects h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.projects a {
+    display: inline-block;
+    background-color: #f4d6df;
+    color: #333333;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.projects a:hover {
+    background-color: #e8b5c5;
+}
